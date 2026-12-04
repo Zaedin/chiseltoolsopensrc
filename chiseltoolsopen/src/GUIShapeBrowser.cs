@@ -621,7 +621,7 @@ namespace chisel.src
             string filename= i.Text;
             if (filename == "") { return false; }
             if (ChiselToolLoader.loader == null) { return false; }
-            capi.ShowChatMessage(ChiselToolLoader.loader.PortfolioSave(portfolioDirectory.GetSaveFilename(filename)));
+            capi.ShowChatMessage(ChiselToolLoader.loader.PortfolioSave(filename, portfolioDirectory));
             RefreshPortfolio();
             
             return true;
